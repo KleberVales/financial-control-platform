@@ -5,4 +5,4 @@
 
 **Java & Spring Software Engineer**
 
-DevOps | Cloud | Generative AI | Methodologies | Architectu
+DevOps | Cloud | Generative AI | Methodologies | Architec
