@@ -6,5 +6,3 @@
 **Java & Spring Software Engineer**
 
 DevOps | Cloud | Generative AI | Methodologies | Architecture
-
-Ba
