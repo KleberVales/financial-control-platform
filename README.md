@@ -7,4 +7,4 @@
 
 DevOps | Cloud | Generative AI | Methodologies | Architecture
 
-Bachelor's Degrees in Computer Scie
+Bachelor's Degrees in Computer Sc
