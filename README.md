@@ -7,5 +7,4 @@
 
 DevOps | Cloud | Generative AI | Methodologies | Architecture
 
-Bachelor's Degrees in Computer Science\
-M
+Bachelor's Degrees in Computer Scienc
