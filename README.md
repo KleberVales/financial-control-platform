@@ -7,4 +7,4 @@
 
 DevOps | Cloud | Generative AI | Methodologies | Architecture
 
-Bachelor's Deg
+Bachelor's
