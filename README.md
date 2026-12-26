@@ -7,4 +7,4 @@
 
 DevOps | Cloud | Generative AI | Methodologies | Architecture
 
-Bachelor's Degrees in Compu
+Bachelor's Degrees in Com
