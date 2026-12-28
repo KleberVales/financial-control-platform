@@ -1,8 +1,6 @@
 # Financial
 
 ---
+
 ### Kleber Vales
 
-**Java & Spring Software Engineer**
-
-DevOps | Cloud | Generative AI | Methodolo
